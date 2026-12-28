@@ -1,0 +1,6 @@
+pandas>=2.0
+gradio>=5.0,<7
+plotly>=5.0
+scikit-learn>=1.4
+scipy>=1.10
+joblib>=1.3
